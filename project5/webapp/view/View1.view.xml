@@ -1,0 +1,70 @@
+<mvc:View controllerName="project5.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:viz.data="sap.viz.ui5.data"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds"
+    xmlns="sap.m">
+        <Page title="Dynamic VizFrame Example with Toggle Options">
+        <content>
+            <!-- Toggle Controls -->
+            <VBox class="sapUiSmallMargin">
+                
+                <!-- Dataset Toggle -->
+                <HBox>
+                    <Text text="Dataset:" class="sapUiSmallMarginEnd"/>
+                    <RadioButtonGroup
+                        id="datasetGroup"
+                        columns="3"
+                        select=".onDatasetChange">
+                        <buttons>
+                            <RadioButton text="Small" key="small"/>
+                            <RadioButton text="Medium" key="medium" selected="true"/>
+                            <RadioButton text="Large" key="large"/>
+                        </buttons>
+                    </RadioButtonGroup>
+                </HBox>
+                
+                <!-- Series Toggle -->
+                <HBox>
+                    <Text text="Series:" class="sapUiSmallMarginEnd"/>
+                    <RadioButtonGroup select=".onSeriesChange">
+                        <buttons>
+                            <RadioButton text="1 Series">
+                                <customData>
+                                    <core:CustomData key="series" value="1"/>
+                                </customData>
+                            </RadioButton>
+                            <RadioButton text="2 Series">
+                                <customData>
+                                    <core:CustomData key="series" value="2"/>
+                                </customData>
+                            </RadioButton>
+                        </buttons>
+                    </RadioButtonGroup>
+                </HBox>
+                
+                <!-- Value Label Switch -->
+                <HBox>
+                    <Text text="Value Label:" class="sapUiSmallMarginEnd"/>
+                    <Switch id="valueLabelSwitch" state="true" change=".onValueLabelToggle"/>
+                </HBox>
+
+                <!-- Axis Title Switch -->
+                <HBox>
+                    <Text text="Axis Title:" class="sapUiSmallMarginEnd"/>
+                    <Switch id="axisTitleSwitch" state="false" change=".onAxisTitleToggle"/>
+                </HBox>
+            </VBox>
+
+            <!-- VizFrame -->
+            <viz:VizFrame
+                id="idVizFrame"
+                uiConfig="{applicationSet:'fiori'}"
+                vizType="bar"
+                height="600px"
+                width="100%">
+            </viz:VizFrame>
+        </content>
+    </Page>
+</mvc:View>

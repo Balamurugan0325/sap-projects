@@ -1,0 +1,304 @@
+{
+  "products": [
+    {
+      "ProductID": "HT-1001",
+      "ProductName": "Smartwatch Pro",
+      "Category": "Smart Devices",
+      "PricePerUnit": "299.99 USD",
+      "AverageRating": 4.3,
+      "Disposable": "26",
+      "Sales2019": 120,
+      "Sales2020": 140,
+      "Sales2021": 160,
+      "Sales2022": 180,
+      "Sales2023": 210,
+      "chartData": [
+        { "Year": "2019", "Sales": 120 },
+        { "Year": "2020", "Sales": 140 },
+        { "Year": "2021", "Sales": 160 },
+        { "Year": "2022", "Sales": 180 },
+        { "Year": "2023", "Sales": 210 }
+      ]
+    },
+    {
+      "ProductID": "HT-1002",
+      "ProductName": "Noise Cancelling Earbuds",
+      "Category": "Audio",
+      "PricePerUnit": "129.99 USD",
+      "AverageRating": 4.6,
+      "Disposable": "18",
+      "Sales2019": 95,
+      "Sales2020": 110,
+      "Sales2021": 125,
+      "Sales2022": 150,
+      "Sales2023": 170,
+      "chartData": [
+        { "Year": "2019", "Sales": 95 },
+        { "Year": "2020", "Sales": 110 },
+        { "Year": "2021", "Sales": 125 },
+        { "Year": "2022", "Sales": 150 },
+        { "Year": "2023", "Sales": 170 }
+      ]
+    },
+    {
+      "ProductID": "HT-1003",
+      "ProductName": "Gaming Mouse Xtreme",
+      "Category": "Computer Components",
+      "PricePerUnit": "59.99 USD",
+      "AverageRating": 4.4,
+      "Disposable": "21",
+      "Sales2019": 140,
+      "Sales2020": 150,
+      "Sales2021": 170,
+      "Sales2022": 185,
+      "Sales2023": 200,
+      "chartData": [
+        { "Year": "2019", "Sales": 140 },
+        { "Year": "2020", "Sales": 150 },
+        { "Year": "2021", "Sales": 170 },
+        { "Year": "2022", "Sales": 185 },
+        { "Year": "2023", "Sales": 200 }
+      ]
+    },
+    {
+      "ProductID": "HT-1004",
+      "ProductName": "Ultra HD Monitor 27\"",
+      "Category": "Computer Systems",
+      "PricePerUnit": "399.99 USD",
+      "AverageRating": 4.8,
+      "Disposable": "30",
+      "Sales2019": 70,
+      "Sales2020": 90,
+      "Sales2021": 95,
+      "Sales2022": 110,
+      "Sales2023": 135,
+      "chartData": [
+        { "Year": "2019", "Sales": 70 },
+        { "Year": "2020", "Sales": 90 },
+        { "Year": "2021", "Sales": 95 },
+        { "Year": "2022", "Sales": 110 },
+        { "Year": "2023", "Sales": 135 }
+      ]
+    },
+    {
+      "ProductID": "HT-1005",
+      "ProductName": "Portable Bluetooth Speaker",
+      "Category": "Audio",
+      "PricePerUnit": "79.99 USD",
+      "AverageRating": 4.5,
+      "Disposable": "16",
+      "Sales2019": 100,
+      "Sales2020": 120,
+      "Sales2021": 140,
+      "Sales2022": 160,
+      "Sales2023": 180,
+      "chartData": [
+        { "Year": "2019", "Sales": 100 },
+        { "Year": "2020", "Sales": 120 },
+        { "Year": "2021", "Sales": 140 },
+        { "Year": "2022", "Sales": 160 },
+        { "Year": "2023", "Sales": 180 }
+      ]
+    },
+    {
+      "ProductID": "HT-1006",
+      "ProductName": "4K Action Camera",
+      "Category": "Cameras",
+      "PricePerUnit": "249.99 USD",
+      "AverageRating": 4.2,
+      "Disposable": "22",
+      "Sales2019": 55,
+      "Sales2020": 70,
+      "Sales2021": 85,
+      "Sales2022": 95,
+      "Sales2023": 110,
+      "chartData": [
+        { "Year": "2019", "Sales": 55 },
+        { "Year": "2020", "Sales": 70 },
+        { "Year": "2021", "Sales": 85 },
+        { "Year": "2022", "Sales": 95 },
+        { "Year": "2023", "Sales": 110 }
+      ]
+    },
+    {
+      "ProductID": "HT-1007",
+      "ProductName": "Wireless Keyboard Pro",
+      "Category": "Computer Components",
+      "PricePerUnit": "89.99 USD",
+      "AverageRating": 4.4,
+      "Disposable": "28",
+      "Sales2019": 130,
+      "Sales2020": 145,
+      "Sales2021": 155,
+      "Sales2022": 175,
+      "Sales2023": 195,
+      "chartData": [
+        { "Year": "2019", "Sales": 130 },
+        { "Year": "2020", "Sales": 145 },
+        { "Year": "2021", "Sales": 155 },
+        { "Year": "2022", "Sales": 175 },
+        { "Year": "2023", "Sales": 195 }
+      ]
+    },
+    {
+      "ProductID": "HT-1008",
+      "ProductName": "Fitness Tracker Plus",
+      "Category": "Wearables",
+      "PricePerUnit": "149.99 USD",
+      "AverageRating": 4.1,
+      "Disposable": "19",
+      "Sales2019": 90,
+      "Sales2020": 105,
+      "Sales2021": 125,
+      "Sales2022": 140,
+      "Sales2023": 165,
+      "chartData": [
+        { "Year": "2019", "Sales": 90 },
+        { "Year": "2020", "Sales": 105 },
+        { "Year": "2021", "Sales": 125 },
+        { "Year": "2022", "Sales": 140 },
+        { "Year": "2023", "Sales": 165 }
+      ]
+    },
+    {
+      "ProductID": "HT-1009",
+      "ProductName": "Noise-Free Headphones",
+      "Category": "Audio",
+      "PricePerUnit": "199.99 USD",
+      "AverageRating": 4.7,
+      "Disposable": "14",
+      "Sales2019": 115,
+      "Sales2020": 130,
+      "Sales2021": 145,
+      "Sales2022": 160,
+      "Sales2023": 185,
+      "chartData": [
+        { "Year": "2019", "Sales": 115 },
+        { "Year": "2020", "Sales": 130 },
+        { "Year": "2021", "Sales": 145 },
+        { "Year": "2022", "Sales": 160 },
+        { "Year": "2023", "Sales": 185 }
+      ]
+    },
+    {
+      "ProductID": "HT-1010",
+      "ProductName": "Smart Home Hub",
+      "Category": "Smart Devices",
+      "PricePerUnit": "179.99 USD",
+      "AverageRating": 4.3,
+      "Disposable": "24",
+      "Sales2019": 60,
+      "Sales2020": 80,
+      "Sales2021": 100,
+      "Sales2022": 120,
+      "Sales2023": 140,
+      "chartData": [
+        { "Year": "2019", "Sales": 60 },
+        { "Year": "2020", "Sales": 80 },
+        { "Year": "2021", "Sales": 100 },
+        { "Year": "2022", "Sales": 120 },
+        { "Year": "2023", "Sales": 140 }
+      ]
+    },
+    {
+      "ProductID": "HT-1011",
+      "ProductName": "VR Headset Pro",
+      "Category": "Gaming",
+      "PricePerUnit": "349.99 USD",
+      "AverageRating": 4.5,
+      "Disposable": "20",
+      "Sales2019": 45,
+      "Sales2020": 55,
+      "Sales2021": 65,
+      "Sales2022": 85,
+      "Sales2023": 100,
+      "chartData": [
+        { "Year": "2019", "Sales": 45 },
+        { "Year": "2020", "Sales": 55 },
+        { "Year": "2021", "Sales": 65 },
+        { "Year": "2022", "Sales": 85 },
+        { "Year": "2023", "Sales": 100 }
+      ]
+    },
+    {
+      "ProductID": "HT-1012",
+      "ProductName": "Laptop Stand Deluxe",
+      "Category": "Accessories",
+      "PricePerUnit": "39.99 USD",
+      "AverageRating": 4.0,
+      "Disposable": "34",
+      "Sales2019": 155,
+      "Sales2020": 165,
+      "Sales2021": 175,
+      "Sales2022": 190,
+      "Sales2023": 210,
+      "chartData": [
+        { "Year": "2019", "Sales": 155 },
+        { "Year": "2020", "Sales": 165 },
+        { "Year": "2021", "Sales": 175 },
+        { "Year": "2022", "Sales": 190 },
+        { "Year": "2023", "Sales": 210 }
+      ]
+    },
+    {
+      "ProductID": "HT-1013",
+      "ProductName": "USB-C Docking Station",
+      "Category": "Computer Components",
+      "PricePerUnit": "119.99 USD",
+      "AverageRating": 4.4,
+      "Disposable": "27",
+      "Sales2019": 80,
+      "Sales2020": 95,
+      "Sales2021": 110,
+      "Sales2022": 125,
+      "Sales2023": 140,
+      "chartData": [
+        { "Year": "2019", "Sales": 80 },
+        { "Year": "2020", "Sales": 95 },
+        { "Year": "2021", "Sales": 110 },
+        { "Year": "2022", "Sales": 125 },
+        { "Year": "2023", "Sales": 140 }
+      ]
+    },
+    {
+      "ProductID": "HT-1014",
+      "ProductName": "Smart Light Bulb Kit",
+      "Category": "Smart Devices",
+      "PricePerUnit": "59.99 USD",
+      "AverageRating": 4.2,
+      "Disposable": "36",
+      "Sales2019": 165,
+      "Sales2020": 180,
+      "Sales2021": 190,
+      "Sales2022": 210,
+      "Sales2023": 225,
+      "chartData": [
+        { "Year": "2019", "Sales": 165 },
+        { "Year": "2020", "Sales": 180 },
+        { "Year": "2021", "Sales": 190 },
+        { "Year": "2022", "Sales": 210 },
+        { "Year": "2023", "Sales": 225 }
+      ]
+    },
+    {
+      "ProductID": "HT-1015",
+      "ProductName": "Portable SSD 1TB",
+      "Category": "Storage",
+      "PricePerUnit": "149.99 USD",
+      "AverageRating": 4.8,
+      "Disposable": "25",
+      "Sales2019": 90,
+      "Sales2020": 115,
+      "Sales2021": 135,
+      "Sales2022": 155,
+      "Sales2023": 185,
+      "chartData": [
+        { "Year": "2019", "Sales": 90 },
+        { "Year": "2020", "Sales": 115 },
+        { "Year": "2021", "Sales": 135 },
+        { "Year": "2022", "Sales": 155 },
+        { "Year": "2023", "Sales": 185 }
+      ]
+    }
+  ]
+}

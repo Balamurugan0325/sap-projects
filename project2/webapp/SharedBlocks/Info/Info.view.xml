@@ -1,0 +1,12 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns:f="sap.ui.layout.form" xmlns="sap.m">
+  <f:SimpleForm>
+        <f:content>
+            <Label text="Product ID"/>
+            <Text text="{ProductID}"/>
+            <Label text="Product Name"/>
+            <Text text="{ProductName}"/>
+            <Label text="Description"/>
+            <Text text="{Description}"/>
+        </f:content>
+    </f:SimpleForm>
+</mvc:View>

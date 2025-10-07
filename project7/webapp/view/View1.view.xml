@@ -1,0 +1,50 @@
+<mvc:View
+    controllerName="project7.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:viz="sap.viz.ui5.controls"
+    xmlns:viz.data="sap.viz.ui5.data"
+    xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds">
+
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <RadioButtonGroup
+                id="chartTypeGroup"
+                columns="4"
+                select="onChartTypeChange"> <!-- use plain event name -->
+                <buttons>
+                    <RadioButton text="Bar" selected="true" />
+                    <RadioButton text="Radar" />
+                    <RadioButton text="Pie" />
+                    <RadioButton text="Donut" />
+                </buttons>
+            </RadioButtonGroup>
+
+            <viz:VizFrame
+                id="idVizFrame"
+                uiConfig="{applicationSet:'fiori'}"
+                vizType="column"
+                width="100%"
+                height="520px">
+                <viz:dataset>
+                    <viz.data:FlattenedDataset data="{/SalesCustomerSet}">
+                        <viz.data:dimensions>
+                            <!-- name must match FeedItem 'values' used below -->
+                            <viz.data:DimensionDefinition name="Customer" value="{CustomerName}" />
+                        </viz.data:dimensions>
+                        <viz.data:measures>
+                            <!-- name must match FeedItem 'values' used below -->
+                            <viz.data:MeasureDefinition name="SalesAmount" value="{SalesAmount}" />
+                        </viz.data:measures>
+                    </viz.data:FlattenedDataset>
+                </viz:dataset>
+
+                <!-- default feeds for column (bar) -->
+                <viz:feeds>
+                    <viz.feeds:FeedItem uid="valueAxis" type="Measure" values="SalesAmount" />
+                    <viz.feeds:FeedItem uid="categoryAxis" type="Dimension" values="Customer" />
+                </viz:feeds>
+            </viz:VizFrame>
+        </content>
+    </Page>
+</mvc:View>

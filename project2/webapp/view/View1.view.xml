@@ -1,0 +1,24 @@
+<mvc:View controllerName="project2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page1" title="{i18n>title}">
+      <Table items="{/products}" mode="SingleSelectMaster" itemPress="onSelect">
+        <columns>
+          <Column width="12em">
+            <Text text="Product"></Text>
+          </Column>
+          <Column hAlign="End">
+            <Text text="Price"></Text>
+          </Column>
+        </columns>
+        <items>
+          <ColumnListItem type="Navigation">
+            <cells>
+              <ObjectIdentifier title="{ProductName}" text="{ProductID}" />
+							<ObjectNumber number="{PricePerUnit}" />
+            </cells>
+          </ColumnListItem>
+        </items>
+      </Table>
+    </Page>
+</mvc:View>

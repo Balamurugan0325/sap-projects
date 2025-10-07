@@ -1,0 +1,37 @@
+<mvc:View controllerName="project2.controller.View3"
+          xmlns:f="sap.ui.layout.form"
+          xmlns:core="sap.ui.core"
+          xmlns:mvc="sap.ui.core.mvc" 
+          xmlns="sap.m">
+        <Page id="page3" >
+          <f:SimpleForm title="Employee" class="sapUiTinyMarginTop">
+            <f:content>
+              <core:Title text="Description" />
+              <Label text="First Name"></Label>
+              <Text text="{Fname}"></Text>
+              <Label text="Last Name"></Label>
+              <Text text="{Lname}"></Text>
+              <Label text="Role"></Label>
+              <Text text="{JobTitle}"></Text>
+              <Label text="Grade"></Label>
+              <Text text="{PayGrade}"></Text>
+              <Label text="Email"></Label>
+              <Text text="{WorkEmail}"></Text>
+              <Label text="Phone"></Label>
+              <Text text="{Office}"></Text>
+              <core:Title text="Address" />
+              <Label text="Home Address"></Label>
+              <Text text="{HomeAddress}"></Text>
+              <Label text="Mailing Address"></Label>
+              <Text text="{MailingAddress}"></Text>
+              <Label text="Home Phone"></Label>
+              <Text text="{Home}"></Text>
+              <Label text="LinkedIn"></Label>
+              <Text text="{LinkedIn}"></Text>
+              <Label text="Twitter"></Label>
+              <Text text="{Twitter}"></Text>
+            </f:content>
+          </f:SimpleForm>
+        </Page>
+</mvc:View>
+        

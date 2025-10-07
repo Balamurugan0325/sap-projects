@@ -1,0 +1,40 @@
+<mvc:View controllerName="project3.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+      <Table id="idTab" items="{/Products}">
+        <columns>
+          <Column >
+            <Text text="ID"></Text>
+          </Column>
+          <Column >
+            <Text text="Name"></Text>
+          </Column>
+          <Column >
+            <Text text="Price"></Text>
+          </Column>
+          <Column >
+            <Text text="Rating"></Text>
+          </Column>
+          <Column >
+            <Text text="Action"></Text>
+          </Column>
+        </columns>
+        <items>
+          <ColumnListItem >
+            <cells>
+              <Text text="{ID}"></Text>
+              <Text text="{Name}"></Text>
+              <Text text="{Price}"></Text>
+              <Input value="{Rating}" editable="true"></Input>
+              <HBox >
+                <Button icon="sap-icon://edit" text="Edit" press="onEdit"></Button>
+                <Button class="sapUiTinyMarginBeginEnd" type="Reject" icon="sap-icon://delete" text="Delete" press="onDelete"></Button>
+                <Button icon="sap-icon://copy" text="Duplicate" press="onDuplicate"></Button>
+              </HBox>
+            </cells>
+          </ColumnListItem>
+        </items>
+      </Table>
+    </Page>
+</mvc:View>

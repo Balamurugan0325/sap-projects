@@ -1,0 +1,53 @@
+{
+  "SalesCustomerSet": [
+    { "CustomerID": "C001", "CustomerName": "ABC Traders", "SalesAmount": 12000 },
+    { "CustomerID": "C002", "CustomerName": "Global Mart", "SalesAmount": 18000 },
+    { "CustomerID": "C003", "CustomerName": "Fresh Foods", "SalesAmount": 9500 },
+    { "CustomerID": "C004", "CustomerName": "Super Bazaar", "SalesAmount": 22000 },
+    { "CustomerID": "C005", "CustomerName": "Daily Needs", "SalesAmount": 14500 },
+    { "CustomerID": "C006", "CustomerName": "City Wholesale", "SalesAmount": 26000 },
+    { "CustomerID": "C007", "CustomerName": "Mega Store", "SalesAmount": 19500 },
+    { "CustomerID": "C008", "CustomerName": "QuickShop", "SalesAmount": 17200 },
+    { "CustomerID": "C009", "CustomerName": "Family Mart", "SalesAmount": 21000 },
+    { "CustomerID": "C010", "CustomerName": "Retail Hub", "SalesAmount": 13500 }
+  ],
+
+  "SalesProductSet": [
+    { "ProductID": "P001", "ProductName": "Laptop", "QuantitySold": 150, "Revenue": 75000 },
+    { "ProductID": "P002", "ProductName": "Mobile", "QuantitySold": 300, "Revenue": 90000 },
+    { "ProductID": "P003", "ProductName": "Tablet", "QuantitySold": 120, "Revenue": 36000 },
+    { "ProductID": "P004", "ProductName": "Headphones", "QuantitySold": 400, "Revenue": 20000 },
+    { "ProductID": "P005", "ProductName": "Smartwatch", "QuantitySold": 250, "Revenue": 50000 },
+    { "ProductID": "P006", "ProductName": "Printer", "QuantitySold": 90, "Revenue": 27000 },
+    { "ProductID": "P007", "ProductName": "Monitor", "QuantitySold": 160, "Revenue": 48000 },
+    { "ProductID": "P008", "ProductName": "Keyboard", "QuantitySold": 500, "Revenue": 25000 },
+    { "ProductID": "P009", "ProductName": "Mouse", "QuantitySold": 600, "Revenue": 18000 },
+    { "ProductID": "P010", "ProductName": "Camera", "QuantitySold": 80, "Revenue": 40000 }
+  ],
+
+  "SalesCurrencySet": [
+    { "CurrencyCode": "USD", "TotalSales": 150000 },
+    { "CurrencyCode": "EUR", "TotalSales": 120000 },
+    { "CurrencyCode": "INR", "TotalSales": 8000000 },
+    { "CurrencyCode": "GBP", "TotalSales": 95000 },
+    { "CurrencyCode": "JPY", "TotalSales": 13000000 },
+    { "CurrencyCode": "AUD", "TotalSales": 110000 },
+    { "CurrencyCode": "CAD", "TotalSales": 98000 },
+    { "CurrencyCode": "CNY", "TotalSales": 1500000 },
+    { "CurrencyCode": "CHF", "TotalSales": 87000 },
+    { "CurrencyCode": "SGD", "TotalSales": 67000 }
+  ],
+
+  "SalesCountrySet": [
+    { "CountryCode": "US", "CountryName": "United States", "Sales": 100000 },
+    { "CountryCode": "DE", "CountryName": "Germany", "Sales": 85000 },
+    { "CountryCode": "IN", "CountryName": "India", "Sales": 120000 },
+    { "CountryCode": "UK", "CountryName": "United Kingdom", "Sales": 70000 },
+    { "CountryCode": "CN", "CountryName": "China", "Sales": 150000 },
+    { "CountryCode": "JP", "CountryName": "Japan", "Sales": 110000 },
+    { "CountryCode": "AU", "CountryName": "Australia", "Sales": 65000 },
+    { "CountryCode": "BR", "CountryName": "Brazil", "Sales": 56000 },
+    { "CountryCode": "CA", "CountryName": "Canada", "Sales": 72000 },
+    { "CountryCode": "FR", "CountryName": "France", "Sales": 81000 }
+  ]
+}

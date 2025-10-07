@@ -1,0 +1,76 @@
+<mvc:View controllerName="project2.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.m"
+	xmlns:info="project2.SharedBlocks.Info"
+	xmlns="sap.uxap">
+   <ObjectPageLayout showTitleInHeaderContent="true">
+     <headerTitle>
+	  <ObjectPageDynamicHeaderTitle >
+	    <expandedHeading>
+		  <m:Title text="{Product}"></m:Title>
+		</expandedHeading>
+		<snappedHeading>
+		  <m:Title text="{Product}"></m:Title>
+		</snappedHeading>
+	  </ObjectPageDynamicHeaderTitle>
+	 </headerTitle>
+	 <headerContent>
+	   <m:FlexBox >
+			<m:Avatar src="{Image}"
+					  displaySize="L"
+					  displayShape="Square"
+					  class="sapUiSmallMarginBegin">
+			</m:Avatar>
+			<m:VBox class="sapUiMediumMarginBegin">
+				<m:Label text="Main Category"/>
+				<m:Text text="{Category}"/>
+			</m:VBox>
+			<m:VBox class="sapUiMediumMarginBegin">
+				<m:Label text="Sub Category"/>
+				<m:Text text="{SubCategory}"/>
+			</m:VBox>
+			<m:VBox class="sapUiMediumMarginBegin">
+				<m:Label text="Price"/>
+				<m:ObjectNumber number="{PricePerUnit}" emphasized="false"/>
+			</m:VBox>
+		</m:FlexBox>
+	 </headerContent>
+	 <sections>
+	   <ObjectPageSection titleUppercase="false" title="General Information">
+	     <subSections>
+		   <ObjectPageSubSection >
+		     <blocks>
+			   <info:Info />
+			 </blocks>
+		   </ObjectPageSubSection>
+		 </subSections>
+	   </ObjectPageSection>
+	   <ObjectPageSection titleUppercase="false" title="User">
+	     <subSections>
+		   <ObjectPageSubSection >
+		     <blocks>
+			   <m:Table items="{/products}" mode="SingleSelectMaster" itemPress="onSelect">
+					<m:columns>
+					<m:Column >
+						<m:Text text="First Name"></m:Text>
+					</m:Column>
+					<m:Column hAlign="End">
+						<m:Text text="Last Name"></m:Text>
+					</m:Column>
+					</m:columns>
+					<m:items>
+					<m:ColumnListItem type="Navigation">
+						<m:cells>
+						<m:Text text="{Fname}"></m:Text>
+						<m:Text text="{Lname}"></m:Text>
+						</m:cells>
+					</m:ColumnListItem>
+					</m:items>
+				</m:Table>
+			 </blocks>
+		   </ObjectPageSubSection>
+		 </subSections>
+	   </ObjectPageSection>
+	 </sections>
+   </ObjectPageLayout>
+</mvc:View>
